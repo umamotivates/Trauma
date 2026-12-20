@@ -1,0 +1,1006 @@
+# TRAUMAROUTE Q
+## Hybrid Classical–Quantum-Inspired Emergency Navigation and Resource Optimisation System
+
+Build a complete, operational, scientifically grounded research application for road safety innovation in India.
+
+**Branding:** TraumaRoute Q | Intelligent Emergency Navigation | Powered by GenAI Pioneer
+
+**Tagline:** Beyond the Nearest Hospital — Towards the Right Treatment, at the Right Time.
+
+**Research demonstration:** IIT Madras Road Safety Hackathon.
+
+---
+
+## 1. RESEARCH BACKGROUND
+
+Conventional emergency response applications depend heavily on:
+
+- Citizen registration
+- QR-based patient identification
+- Crowdsourced information
+- Real-time hospital bed availability
+- Continuous ambulance tracking
+- Institutional participation
+- Reliable internet connectivity
+- Centralised emergency databases
+
+These dependencies limit practical implementation, particularly in rural India.
+
+Another major problem is that accident victims may be transported to the nearest hospital rather than a hospital capable of providing appropriate treatment. This can result in unnecessary secondary transfers and preventable treatment delays.
+
+During multiple accidents and mass-casualty emergencies, limited ambulances, hospital capacity and treatment resources create complex allocation problems.
+
+Develop a hybrid computational platform combining geospatial intelligence, uncertainty-aware decision-making, classical optimisation, QUBO formulation and quantum-inspired annealing.
+
+The application must investigate whether these methods improve emergency resource allocation under incomplete information.
+
+Do not assume that the proposed algorithms outperform existing methods. Demonstrate performance through reproducible computational experiments.
+
+---
+
+## 2. FUNDAMENTAL DESIGN PRINCIPLES
+
+The system must:
+
+- Function without citizen registration.
+- Function without patient QR codes.
+- Function without compulsory crowdsourcing.
+- Function without mandatory hospital participation.
+- Support unidentified accident victims.
+- Explicitly handle incomplete information.
+- Distinguish known, unknown and unavailable resources.
+- Support offline computational experiments.
+- Remain operational when external APIs fail.
+- Use actual mathematical algorithms rather than LLM-generated numerical decisions.
+- Maintain human oversight for clinical and emergency decisions.
+
+Do not build a conventional ambulance booking application.
+
+Do not build unnecessary AI agents.
+
+Do not make unsupported claims about quantum advantage, clinical effectiveness or lives saved.
+
+---
+
+## 3. APPLICATION ARCHITECTURE
+
+Create the following integrated modules:
+
+1. Emergency Intelligence Command Centre
+2. Geospatial Road Network Intelligence
+3. Hospital Capability Intelligence
+4. Individual Emergency Navigator
+5. Mass-Casualty Resource Optimisation
+6. Quantum-Inspired Computing Laboratory
+7. Missing Data and Infrastructure Failure Laboratory
+8. Monte Carlo Research Simulator
+9. Classical versus Quantum-Inspired Benchmarking
+10. Explainable AI Research Assistant
+11. Research Report Generator
+12. Hackathon Presentation Mode
+
+Every module must be fully functional and interconnected.
+
+---
+
+## 4. USER INTERFACE AND EXPERIENCE
+
+Create a premium, futuristic emergency command centre interface.
+
+Use:
+
+- Deep navy and charcoal backgrounds.
+- Cyan and electric blue for navigation.
+- Violet for quantum-inspired computation.
+- Green for confirmed resources.
+- Amber for uncertain resources.
+- Red for unavailable resources and emergencies.
+- Interactive geographical maps.
+- Animated route visualisations.
+- Real-time simulation progress indicators.
+- Professional scientific charts.
+- Responsive desktop, tablet and mobile layouts.
+
+The opening screen should display:
+
+TRAUMAROUTE Q
+
+HYBRID CLASSICAL–QUANTUM-INSPIRED EMERGENCY INTELLIGENCE
+
+Below this, show two primary operational modes:
+
+**MODE 1 — INDIVIDUAL EMERGENCY NAVIGATION**
+
+**MODE 2 — MASS-CASUALTY RESOURCE OPTIMISATION**
+
+Include a separate Quantum Research Laboratory.
+
+Create a professional cinematic introduction with optional sound effects and voice narration. Provide mute and accessibility controls.
+
+Do not allow decorative animations to interfere with computation or usability.
+
+---
+
+## 5. GEOSPATIAL ROAD NETWORK ENGINE
+
+Use Raichur district, Karnataka, India, as the initial geographical research region.
+
+Integrate:
+
+- OpenStreetMap
+- Leaflet
+- OSRM routing services where accessible
+- GeoJSON
+- Graph-based road network representation
+
+Support:
+
+- Accident location selection.
+- Hospital location visualisation.
+- Road network analysis.
+- Alternative route generation.
+- Rural road accessibility.
+- Simulated road closures.
+- Flooded or blocked road segments.
+- Seasonal accessibility restrictions.
+- Variable travel speeds.
+- Estimated transportation times.
+
+Implement Dijkstra's algorithm and A* search for classical route computation.
+
+Use real geographical data where available.
+
+Provide a fully functional synthetic road network fallback.
+
+Clearly label geographical data, simulated travel conditions and unverified information.
+
+Never represent synthetic hospital capabilities as verified real-world facts.
+
+---
+
+## 6. HOSPITAL CAPABILITY INTELLIGENCE
+
+Create at least 15 editable synthetic hospital profiles.
+
+Include:
+
+- Hospital identifier.
+- Geographical coordinates.
+- Emergency department capability.
+- Trauma centre classification.
+- CT scanner availability.
+- Operating theatre capability.
+- ICU capacity.
+- Neurosurgery capability.
+- Orthopaedic surgery capability.
+- Blood bank access.
+- Emergency stabilisation capability.
+- Simulated treatment capacity.
+- Estimated referral delay.
+- Estimated preparation delay.
+- Last verification timestamp.
+- Data reliability.
+- Resource readiness status.
+
+Every capability must support three states:
+
+- Confirmed
+- Unavailable
+- Unknown
+
+Include configurable uncertainty probabilities.
+
+Do not equate unknown with available.
+
+Support importing verified hospital data through CSV and JSON.
+
+Provide a hospital capability matrix with filters and editing controls.
+
+No patient identity or personal medical information is required.
+
+---
+
+## 7. INDIVIDUAL EMERGENCY NAVIGATOR
+
+Allow researchers to simulate a single road accident victim.
+
+Inputs:
+
+- Accident location.
+- Simulated injury category.
+- Research-defined treatment requirements.
+- Ambulance response delay.
+- Transportation conditions.
+- Hospital readiness.
+- Referral delays.
+- Missing information percentage.
+
+Compare three routing approaches.
+
+### Algorithm A — Nearest Hospital
+
+Select the geographically nearest hospital based on estimated travel time.
+
+### Algorithm B — Nearest Suitable Trauma Centre
+
+Select the nearest designated facility satisfying the known treatment requirements.
+
+### Algorithm C — Uncertainty-Aware Emergency Navigation
+
+Evaluate:
+
+- Transportation time.
+- Known hospital capabilities.
+- Probability of treatment readiness.
+- Information reliability.
+- Data freshness.
+- Potential referral delays.
+- Secondary transportation requirements.
+- Expected time to appropriate treatment.
+- Uncertainty-related penalties.
+
+Use clinician-configurable eligibility constraints.
+
+Support both direct transportation and stabilisation-first pathways.
+
+Do not automatically bypass a nearby stabilisation facility when clinical constraints prohibit doing so.
+
+When essential information cannot be confirmed, display an explicit verification or escalation requirement.
+
+Show:
+
+- Ranked destination alternatives.
+- Estimated transportation time.
+- Expected treatment accessibility time.
+- Referral risk.
+- Information uncertainty.
+- Route visualisation.
+- Reasons for selection.
+- Missing information warnings.
+
+Create an animated timeline comparing direct transportation against secondary hospital transfer.
+
+---
+
+## 8. UNCERTAINTY-AWARE MATHEMATICAL MODEL
+
+Implement a transparent computational objective function.
+
+For each eligible destination, evaluate:
+
+Expected treatment accessibility cost =
+
+Travel time + expected preparation delay + expected referral delay + expected secondary transportation delay + configurable uncertainty penalty.
+
+Calculate expected referral and secondary transportation costs using explicitly defined readiness probabilities.
+
+Avoid double-counting delays.
+
+Use configurable parameters rather than hardcoded favourable assumptions.
+
+Provide an expandable mathematical explanation panel.
+
+Include:
+
+- Input parameters.
+- Probability assumptions.
+- Objective function components.
+- Individual destination scores.
+- Sensitivity analysis.
+- Uncertainty intervals.
+
+Probabilities derived from synthetic assumptions must be clearly identified as uncalibrated research parameters.
+
+Do not represent these probabilities as clinically validated predictions.
+
+---
+
+## 9. MASS-CASUALTY RESOURCE OPTIMISATION
+
+This is the primary combinatorial optimisation research module.
+
+Allow simulation of:
+
+- Multiple simultaneous road accidents.
+- Bus accidents.
+- Highway pileups.
+- Flood-related road emergencies.
+- Rural transportation disasters.
+
+Support configurable scenarios containing:
+
+- 1–100 simulated accident victims.
+- 2–30 hospitals.
+- 1–50 ambulances.
+- Different simulated treatment requirements.
+- Limited hospital treatment capacity.
+- Limited ambulance capacity.
+- Variable transportation times.
+- Uncertain resource availability.
+- Road network disruptions.
+
+Optimise the allocation of victims to eligible hospitals and ambulance resources.
+
+The optimisation objectives should include:
+
+- Minimising total treatment accessibility time.
+- Minimising maximum individual waiting time.
+- Reducing avoidable secondary transfers.
+- Preventing hospital capacity violations.
+- Preventing ambulance allocation conflicts.
+- Respecting research-defined clinical priority constraints.
+- Reducing uncertainty exposure.
+- Improving resource utilisation.
+
+Do not allow the algorithm to assign victims to facilities known to lack essential treatment capabilities.
+
+Include an unresolved or escalation option when no feasible assignment exists.
+
+Show a dynamic emergency resource allocation map.
+
+Animate simulated ambulance movements and hospital allocations.
+
+Display hospital load before and after optimisation.
+
+Clearly identify all resource movements as simulated.
+
+---
+
+## 10. QUANTUM-INSPIRED OPTIMISATION ENGINE
+
+Implement a genuine Quadratic Unconstrained Binary Optimisation formulation.
+
+Use binary decision variables:
+
+x(i,j) = 1 when simulated patient i is assigned to hospital j.
+
+x(i,j) = 0 otherwise.
+
+For ambulance-aware experiments, extend the formulation using additional assignment variables or a clearly documented staged allocation approach.
+
+Construct a QUBO objective containing:
+
+- Expected transportation and treatment accessibility costs.
+- Assignment penalties.
+- Hospital capacity penalties.
+- Ambulance resource conflict penalties where modelled.
+- Uncertainty penalties.
+- Clinically defined eligibility constraints.
+- Unresolved assignment costs.
+
+Ensure each patient is assigned to exactly one eligible destination or an explicit unresolved state.
+
+Use quadratic penalties for equality constraints.
+
+For inequality capacity constraints, use appropriate slack-variable encoding or another mathematically valid QUBO transformation.
+
+Do not incorrectly penalise unused hospital capacity.
+
+Remove clinically ineligible assignment variables wherever possible.
+
+Provide a mathematical QUBO construction panel showing:
+
+- Decision variables.
+- Linear coefficients.
+- Quadratic coefficients.
+- Constraint penalties.
+- QUBO matrix.
+- Objective energy.
+- Feasibility status.
+
+Allow users to configure penalty weights.
+
+Validate every returned solution against the original constraints.
+
+Reject infeasible solutions or explicitly label them as infeasible.
+
+---
+
+## 11. QUANTUM-INSPIRED ANNEALING SOLVER
+
+Implement an actual browser-based simulated annealing solver for the QUBO model.
+
+Include:
+
+- Seeded random initialisation.
+- Binary state representation.
+- Energy calculation.
+- Candidate state generation.
+- Energy difference calculation.
+- Metropolis acceptance criterion.
+- Temperature scheduling.
+- Cooling rate.
+- Iteration limits.
+- Multiple independent restarts.
+- Best feasible solution tracking.
+- Convergence history.
+
+Allow configuration of:
+
+- Initial temperature.
+- Final temperature.
+- Cooling rate.
+- Iterations.
+- Number of restarts.
+- Random seed.
+- Constraint penalty weights.
+
+Visualise the optimisation process through:
+
+- Energy convergence graphs.
+- Temperature versus iteration graphs.
+- Accepted and rejected transitions.
+- Best solution progression.
+- Feasibility improvements.
+- Constraint violation counts.
+
+Label this solver accurately:
+
+**Classical simulated annealing applied to a quantum-compatible QUBO formulation.**
+
+Do not describe it as execution on a quantum computer.
+
+Do not claim that it exhibits quantum tunnelling, quantum entanglement or quantum superposition.
+
+---
+
+## 12. OPTIONAL GENUINE QUANTUM COMPUTING LABORATORY
+
+Create a separate experimental module for small quantum optimisation problems.
+
+Support exporting reduced QUBO problems for:
+
+- Qiskit-based QAOA experiments.
+- D-Wave Ocean SDK experiments.
+- Classical exact QUBO solvers.
+- External quantum annealing platforms.
+
+Generate downloadable Python scripts and Google Colab-compatible notebooks.
+
+Include:
+
+- QUBO-to-Ising transformation.
+- QAOA circuit construction.
+- Configurable circuit depth.
+- Quantum simulator execution instructions.
+- Measurement outcome analysis.
+- Comparison with classical exact solutions.
+
+If a genuine quantum circuit simulator is implemented inside the application, restrict it to small computationally manageable problems.
+
+Clearly distinguish three execution categories:
+
+1. Classical quantum-inspired optimisation.
+2. Quantum circuit simulation.
+3. Actual quantum hardware execution.
+
+Only display quantum hardware results when a real external execution has been performed and its results imported.
+
+Never fabricate quantum hardware access, job identifiers, circuit measurements or performance results.
+
+The core application must remain fully functional without quantum hardware access.
+
+---
+
+## 13. QUANTUM NAVIGATOR
+
+Create a dedicated visual interface called Q-Navigator.
+
+Show:
+
+- Accident locations.
+- Eligible hospitals.
+- Alternative transportation routes.
+- Available simulated ambulances.
+- Hospital capacity.
+- Uncertainty indicators.
+- Classical allocation results.
+- Quantum-inspired allocation results.
+
+Allow side-by-side comparison of routing and allocation strategies.
+
+When multiple accidents occur, display how competing emergency demands affect resource allocation.
+
+Provide a step-by-step optimisation explanation.
+
+Show why the algorithm selected a particular destination and why other destinations were rejected.
+
+Do not confuse route calculation with quantum optimisation.
+
+Classical graph algorithms calculate transportation paths.
+
+The QUBO optimisation engine selects resource assignments using those transportation costs.
+
+---
+
+## 14. COMPARATIVE ALGORITHM BENCHMARKING
+
+Implement the following competing methods.
+
+### Baseline A
+
+Nearest hospital assignment.
+
+### Baseline B
+
+Nearest eligible trauma facility assignment.
+
+### Baseline C
+
+Greedy uncertainty-aware resource allocation.
+
+### Baseline D
+
+Classical constrained optimisation using an appropriate assignment, min-cost flow, integer programming or branch-and-bound method.
+
+### Proposed Method E
+
+QUBO-based quantum-inspired simulated annealing.
+
+### Reference Method F
+
+Exact exhaustive optimisation for small problem instances.
+
+For individual accident scenarios, benchmark only relevant methods.
+
+For mass-casualty scenarios, benchmark all applicable methods.
+
+Use identical problem instances, hospital conditions, transportation costs and constraints.
+
+Compare:
+
+- Total treatment accessibility time.
+- Mean treatment accessibility time.
+- Maximum waiting time.
+- Secondary transfer rate.
+- Unsuitable destination rate.
+- Unresolved assignment rate.
+- Hospital capacity violations.
+- Ambulance allocation conflicts.
+- Resource utilisation.
+- Objective function value.
+- Algorithm execution time.
+- Optimality gap where an exact solution is available.
+- Solution stability across random seeds.
+
+Use comparable computational budgets where appropriate.
+
+Do not deliberately weaken classical baselines.
+
+Do not hardcode quantum-inspired superiority.
+
+Report situations where classical methods perform better.
+
+---
+
+## 15. MISSING DATA STRESS-TESTING LABORATORY
+
+Create an interactive laboratory investigating emergency system performance when data is unavailable.
+
+Provide a missing-data slider from 0% to 100%.
+
+Allow independent control of:
+
+- Missing hospital capability information.
+- Missing hospital readiness information.
+- Outdated hospital records.
+- Unknown ambulance availability.
+- Unknown treatment capacity.
+- Road network failures.
+- External API failures.
+- Communication disruptions.
+
+Support random and geographically clustered missing-data patterns.
+
+Simulate situations where no citizen information is available.
+
+Keep the simulated ground truth separate from the incomplete observations supplied to algorithms.
+
+Algorithms must never access hidden ground truth when making decisions.
+
+Use hidden ground truth only for experimental evaluation.
+
+Compare how each method responds to deteriorating information quality.
+
+Show:
+
+- Decision reliability.
+- Unresolved cases.
+- Unsafe or infeasible assignments.
+- Treatment accessibility.
+- Resource allocation quality.
+- Sensitivity to uncertainty.
+
+Allow the system to abstain rather than make unsupported decisions.
+
+---
+
+## 16. MONTE CARLO RESEARCH SIMULATOR
+
+Create a reproducible scientific experimentation environment.
+
+Support:
+
+- 100 simulations.
+- 1,000 simulations.
+- 5,000 simulations.
+- 10,000 simulations.
+
+Use configurable random seeds.
+
+Generate variable scenarios containing:
+
+- Accident locations.
+- Victim counts.
+- Simulated treatment requirements.
+- Hospital capabilities.
+- Resource readiness.
+- Road conditions.
+- Referral delays.
+- Ambulance availability.
+- Missing information patterns.
+
+Run all applicable algorithms against identical scenario sets.
+
+Use paired comparisons.
+
+Calculate:
+
+- Mean.
+- Median.
+- Standard deviation.
+- Interquartile range.
+- 90th and 95th percentiles.
+- Confidence intervals where appropriate.
+- Paired performance differences.
+- Optimality gaps.
+- Constraint violation frequencies.
+
+Report unresolved cases separately.
+
+Do not silently exclude unresolved cases to improve average treatment accessibility metrics.
+
+Allow configurable penalties and sensitivity analysis for unresolved outcomes.
+
+Use Web Workers to avoid freezing the application during large simulations.
+
+Provide progress indicators and cancellation controls.
+
+---
+
+## 17. RESEARCH VISUALISATION DASHBOARD
+
+Create interactive charts for:
+
+- Classical versus quantum-inspired performance.
+- Missing data versus treatment accessibility.
+- Victim count versus optimisation complexity.
+- Hospital capacity versus unresolved cases.
+- Algorithm runtime versus problem size.
+- QUBO energy convergence.
+- Optimality gap versus computational budget.
+- Secondary transfer frequency.
+- Hospital utilisation.
+- Uncertainty versus decision reliability.
+- Performance across different random seeds.
+- Sensitivity to constraint penalties.
+
+Display only computed results.
+
+Include downloadable charts.
+
+Provide filters for scenario type, victim count, missing-data percentage and algorithm.
+
+Allow researchers to inspect individual experimental runs.
+
+---
+
+## 18. COMBINATORIAL COMPLEXITY VISUALISER
+
+Create an educational interactive module explaining why multiple-victim resource allocation is computationally challenging.
+
+Allow users to change:
+
+- Number of victims.
+- Number of hospitals.
+- Number of ambulances.
+
+For the simplified patient-to-hospital assignment problem, display:
+
+Possible raw assignments = number of hospitals raised to the power of number of patients.
+
+Show examples such as:
+
+10 patients and 5 hospitals = 9,765,625 possible raw assignments.
+
+20 patients and 10 hospitals = 100,000,000,000,000,000,000 possible raw assignments.
+
+Explain that this is the unconstrained search space, not necessarily the computational complexity of an efficient classical solver.
+
+Visualise how capacity constraints and treatment eligibility reduce the feasible search space.
+
+Explain why optimisation algorithms are needed.
+
+Do not claim that quantum computing is automatically faster.
+
+---
+
+## 19. OFFLINE AND DATA-INDEPENDENT OPERATION
+
+The application must operate without:
+
+- Citizen accounts.
+- Patient registration.
+- Live crowdsourcing.
+- Mandatory hospital updates.
+- Gemini connectivity.
+- Quantum hardware connectivity.
+
+Cache the synthetic research dataset locally.
+
+Provide a synthetic road network and offline routing fallback.
+
+Support manual hospital data updates.
+
+Provide CSV and JSON import and export.
+
+Clearly display:
+
+- Last data verification date.
+- Data source.
+- Information reliability.
+- Offline status.
+- Unavailable services.
+
+When external services fail, continue computational research using clearly labelled fallback data.
+
+Do not fabricate live information.
+
+---
+
+## 20. GEMINI EXPLAINABLE AI RESEARCH ASSISTANT
+
+Integrate Gemini as an optional research assistant.
+
+Gemini may:
+
+- Explain mathematical algorithms.
+- Interpret computed experimental results.
+- Explain QUBO and Ising models.
+- Explain annealing and QAOA.
+- Summarise performance differences.
+- Identify experimental limitations.
+- Explain uncertainty.
+- Generate research summaries.
+- Answer questions about the application.
+
+Provide Gemini with structured outputs from the computational engines.
+
+Gemini must not:
+
+- Generate fabricated numerical results.
+- Invent hospital capabilities.
+- Make clinical diagnoses.
+- Issue emergency dispatch instructions.
+- Invent research citations.
+- Claim quantum advantage without evidence.
+- Override mathematical constraints.
+
+The computational engines must remain independent of Gemini.
+
+---
+
+## 21. RESEARCH REPORT GENERATOR
+
+Generate a comprehensive downloadable research report containing:
+
+- Abstract.
+- Problem statement.
+- Indian rural road safety context.
+- Existing solution limitations.
+- Crowdsourcing dependency analysis.
+- Research hypothesis.
+- Proposed hybrid architecture.
+- Classical routing methodology.
+- Uncertainty-aware objective function.
+- QUBO formulation.
+- Quantum-inspired annealing methodology.
+- Experimental design.
+- Benchmarking methods.
+- Actual computed results.
+- Statistical analysis.
+- Computational limitations.
+- Clinical and operational limitations.
+- Future validation requirements.
+- Conclusion.
+
+Include charts, mathematical equations and experimental configurations.
+
+Support:
+
+- Printable PDF.
+- CSV datasets.
+- JSON experiment configurations.
+- Research result exports.
+- Python benchmarking scripts.
+- Google Colab-compatible notebooks.
+
+Only include verified research citations supplied by the researcher or retrieved through a verifiable source mechanism.
+
+Mark unverified references as requiring verification.
+
+---
+
+## 22. HACKATHON JURY PRESENTATION MODE
+
+Create a guided full-screen demonstration lasting approximately five minutes.
+
+### Scene 1 — The Existing Problem
+
+Show a rural road accident where the nearest hospital lacks the required treatment capability.
+
+Demonstrate the potential secondary transfer delay.
+
+### Scene 2 — Uncertainty-Aware Navigation
+
+Show how the system evaluates alternative destinations without citizen registration.
+
+### Scene 3 — Multiple Simultaneous Accidents
+
+Introduce 20 simulated accident victims, 10 hospitals and limited ambulance resources.
+
+### Scene 4 — Conventional Allocation Failure
+
+Run conventional allocation methods.
+
+Display any overloaded hospitals, unresolved cases or resource conflicts actually produced by the algorithms.
+
+### Scene 5 — Quantum-Inspired Optimisation
+
+Construct the QUBO model.
+
+Run simulated annealing.
+
+Visualise energy convergence and the resulting feasible resource assignments.
+
+### Scene 6 — Infrastructure Failure
+
+Remove 60% of hospital readiness information and introduce road closures.
+
+Rerun the algorithms.
+
+### Scene 7 — Scientific Benchmarking
+
+Execute 1,000 reproducible simulations.
+
+Display actual comparative findings.
+
+### Scene 8 — Research Conclusion
+
+Summarise:
+
+- Where the proposed method performs better.
+- Where classical methods perform better.
+- How missing information affects performance.
+- Remaining implementation challenges.
+- Future quantum hardware research opportunities.
+
+Use optional voice narration, cinematic transitions and restrained sound effects.
+
+Never pre-script a favourable experimental outcome.
+
+---
+
+## 23. TECHNICAL IMPLEMENTATION
+
+Use:
+
+- React.
+- TypeScript.
+- Leaflet.
+- OpenStreetMap.
+- Recharts.
+- Web Workers.
+- Seeded random-number generation.
+- Local browser storage.
+- Modular computational engines.
+- Deterministic mathematical functions.
+
+Suggested code organisation:
+
+- RoadNetworkEngine
+- HospitalCapabilityEngine
+- ScenarioGenerator
+- ClassicalRoutingEngine
+- UncertaintyModel
+- ClassicalAllocationSolver
+- QUBOBuilder
+- SimulatedAnnealingSolver
+- FeasibilityValidator
+- QuantumExperimentExporter
+- MonteCarloEngine
+- StatisticalAnalysisEngine
+- ResearchReportEngine
+- GeminiExplanationService
+
+Implement unit tests for:
+
+- Dijkstra and A* routing.
+- Assignment constraints.
+- Capacity constraints.
+- QUBO energy calculation.
+- QUBO-to-Ising transformation.
+- Annealing acceptance logic.
+- Feasibility validation.
+- Missing-data handling.
+- Random seed reproducibility.
+- Statistical calculations.
+- Exact small-instance benchmarking.
+- Offline fallback behaviour.
+
+Verify all mathematical functions using small problems with known solutions.
+
+---
+
+## 24. SCIENTIFIC INTEGRITY AND SAFETY
+
+Display prominently throughout the application:
+
+RESEARCH PROTOTYPE — NOT FOR REAL-WORLD CLINICAL OR EMERGENCY DISPATCH DECISIONS.
+
+The system must not claim:
+
+- Proven mortality reduction.
+- Proven clinical effectiveness.
+- Verified real-time hospital readiness.
+- Global research novelty.
+- Quantum computational advantage.
+- Actual quantum hardware execution without evidence.
+
+Clearly distinguish:
+
+- Verified geographical data.
+- Synthetic hospital data.
+- Simulated accident scenarios.
+- Computed experimental results.
+- Research assumptions.
+- Unverified clinical parameters.
+
+Actual deployment would require emergency service partnerships, verified operational data, clinical validation, privacy assessment and appropriate regulatory approvals.
+
+---
+
+## 25. FINAL BUILD INSTRUCTIONS
+
+Build the complete operational application.
+
+Do not generate merely:
+
+- A landing page.
+- A static dashboard.
+- A conceptual prototype.
+- Decorative quantum animations.
+- Hardcoded experimental results.
+- Non-functional buttons.
+- Fake maps.
+- Fabricated quantum computing outputs.
+
+Prioritise implementation in this order:
+
+1. Computational engines and reproducible scenarios.
+2. Classical routing and allocation baselines.
+3. Uncertainty-aware optimisation.
+4. QUBO construction.
+5. Quantum-inspired annealing.
+6. Feasibility validation.
+7. Comparative benchmarking.
+8. Interactive geographical dashboard.
+9. Research exports.
+10. Optional Gemini and genuine quantum experiment integrations.
+11. Cinematic presentation mode.
+
+If an optional integration is unavailable, retain a fully functional offline alternative and clearly explain the limitation.
+
+Generate the complete application now.
+
+The final application should demonstrate a scientifically testable hybrid classical–quantum-inspired emergency navigation and resource optimisation framework that reduces dependence on crowdsourced data and investigates emergency response under uncertainty.

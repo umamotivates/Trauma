@@ -1,0 +1,6 @@
+{
+  "name": "TraumaRoute Q",
+  "description": "Hybrid classical and quantum-inspired emergency navigation and mass-casualty resource optimisation research platform for IIT Madras Road Safety Hackathon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
